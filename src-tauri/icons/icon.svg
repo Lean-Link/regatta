@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="1024" height="1024">
+  <!-- Regatta: three boats in lanes, each further along than the one above, as the bars of a Gantt
+       chart. Lean-Link's gold and ink; the sails behind are grey, the one in front is emerald. Made by make_icon.py: change
+       the shapes there, not here. -->
+  <rect width="100" height="100" rx="22" fill="#f5bc1e"/>
+  <polygon points="30,13 30,32.5 46,32.5" fill="#0d0d0d" opacity="0.55"/>
+  <polygon points="11,34 49,34 42,41.5 14,41.5" fill="#0d0d0d"/>
+  <polygon points="50,35 50,54.5 66,54.5" fill="#0d0d0d" opacity="0.55"/>
+  <polygon points="31,56 69,56 62,63.5 34,63.5" fill="#0d0d0d"/>
+  <polygon points="70,57 70,76.5 86,76.5" fill="#0e915b"/>
+  <polygon points="51,78 89,78 82,85.5 54,85.5" fill="#0d0d0d"/>
+</svg>

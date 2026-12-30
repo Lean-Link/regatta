@@ -1,0 +1,48 @@
+# Looks for libraries with known faults and for licences that are not on the list in deny.toml.
+# Every week as well, since a fault becomes known without anything changing here.
+name: Audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**/Cargo.toml"
+      - Cargo.lock
+      - deny.toml
+      - ui/package.json
+      - ui/package-lock.json
+      - .github/workflows/audit.yml
+  pull_request:
+    paths:
+      - "**/Cargo.toml"
+      - Cargo.lock
+      - deny.toml
+      - ui/package.json
+      - ui/package-lock.json
+      - .github/workflows/audit.yml
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  libraries:
+    name: Libraries
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      # Not one of GitHub's own actions, so it is named by its commit, which cannot be moved.
+      - name: Rust (faults, licences, sources)
+        uses: EmbarkStudios/cargo-deny-action@bb119f768ea239e765aeaef5769558d4f21213aa # v2.1.5
+        with:
+          command: check
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+      - name: Interface (faults)
+        if: always()
+        run: npm audit
+        working-directory: ui

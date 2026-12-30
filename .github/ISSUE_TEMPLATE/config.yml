@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security problem
+    url: https://github.com/Lean-Link/regatta/security/advisories/new
+    about: Please report it here, where only the maintainers see it, and not as an issue.

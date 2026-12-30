@@ -1,0 +1,19 @@
+name: An idea
+description: Something Regatta could do, or do better.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: The task itself, before any solution. PARITY.md lists what is known to be missing.
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How could Regatta help with that?
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you do it today?

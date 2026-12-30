@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = ["crates/*", "src-tauri"]
+
+[workspace.package]
+version = "0.2.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+# Parts of one program, not libraries for others: `cargo publish` refuses them.
+publish = false
+
+[workspace.dependencies]
+core-model = { path = "crates/core-model" }
+exchange = { path = "crates/exchange" }
+scheduler = { path = "crates/scheduler" }
+mpp = { path = "crates/mpp" }
+mspdi = { path = "crates/mspdi" }
+storage = { path = "crates/storage" }
+app-core = { path = "crates/app-core" }
+chrono = { version = "0.4", default-features = false, features = ["std", "serde", "clock"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+thiserror = "2"
+proptest = "1"
+
+[profile.release]
+lto = "thin"
+codegen-units = 4
+strip = true
+

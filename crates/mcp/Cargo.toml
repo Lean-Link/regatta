@@ -1,0 +1,20 @@
+[package]
+name = "regatta-mcp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "Regatta as an MCP server: an assistant opens, reads and changes plan files over stdio, without the window."
+
+[[bin]]
+name = "regatta-mcp"
+path = "src/main.rs"
+
+[dependencies]
+app-core.workspace = true
+core-model.workspace = true
+chrono.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile = "3"

@@ -1,0 +1,11 @@
+/target
+node_modules
+/ui/dist
+/ui/*.tsbuildinfo
+/src-tauri/gen/schemas
+*.regatta.autosave
+*.tmp
+/study.cany
+__pycache__
+
+/docs/images/frames

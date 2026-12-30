@@ -1,0 +1,24 @@
+[package]
+name = "app-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "Regatta's application behaviour behind one JSON call, without any window."
+
+[dependencies]
+core-model.workspace = true
+scheduler.workspace = true
+mpp.workspace = true
+mspdi.workspace = true
+storage.workspace = true
+chrono.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+tempfile = "3"
+tiny_http = "0.12"
+# Takes test files apart to damage them, as the reader does.
+cfb = "0.14"

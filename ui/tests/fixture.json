@@ -1,0 +1,2214 @@
+{
+  "state": {
+    "assignments": [
+      {
+        "baselines": [],
+        "cost": 0.0,
+        "costAmount": 0.0,
+        "overtimeWork": 0,
+        "rateTable": 0,
+        "resourceUid": 16,
+        "taskUid": 5,
+        "uid": 17,
+        "units": 1.0,
+        "work": 1440
+      },
+      {
+        "baselines": [],
+        "cost": 0.0,
+        "costAmount": 0.0,
+        "overtimeWork": 0,
+        "rateTable": 0,
+        "resourceUid": 16,
+        "taskUid": 6,
+        "uid": 18,
+        "units": 1.0,
+        "work": 960
+      },
+      {
+        "baselines": [],
+        "cost": 0.0,
+        "costAmount": 0.0,
+        "overtimeWork": 0,
+        "rateTable": 0,
+        "resourceUid": 19,
+        "taskUid": 6,
+        "uid": 20,
+        "units": 1.0,
+        "work": 960
+      },
+      {
+        "baselines": [],
+        "cost": 0.0,
+        "costAmount": 0.0,
+        "overtimeWork": 0,
+        "rateTable": 0,
+        "resourceUid": 19,
+        "taskUid": 8,
+        "uid": 21,
+        "units": 1.0,
+        "work": 2400
+      },
+      {
+        "baselines": [],
+        "cost": 0.0,
+        "costAmount": 0.0,
+        "overtimeWork": 0,
+        "rateTable": 0,
+        "resourceUid": 19,
+        "taskUid": 9,
+        "uid": 22,
+        "units": 1.0,
+        "work": 1920
+      },
+      {
+        "baselines": [],
+        "cost": 0.0,
+        "costAmount": 0.0,
+        "overtimeWork": 0,
+        "rateTable": 0,
+        "resourceUid": 23,
+        "taskUid": 10,
+        "uid": 24,
+        "units": 1.0,
+        "work": 1440
+      },
+      {
+        "baselines": [],
+        "cost": 0.0,
+        "costAmount": 0.0,
+        "overtimeWork": 0,
+        "rateTable": 0,
+        "resourceUid": 25,
+        "taskUid": 10,
+        "uid": 26,
+        "units": 3.0,
+        "work": 4320
+      },
+      {
+        "baselines": [],
+        "cost": 0.0,
+        "costAmount": 0.0,
+        "overtimeWork": 0,
+        "rateTable": 0,
+        "resourceUid": 16,
+        "taskUid": 11,
+        "uid": 27,
+        "units": 1.0,
+        "work": 480
+      },
+      {
+        "baselines": [],
+        "cost": 0.0,
+        "costAmount": 0.0,
+        "overtimeWork": 0,
+        "rateTable": 0,
+        "resourceUid": 23,
+        "taskUid": 14,
+        "uid": 28,
+        "units": 1.0,
+        "work": 2880
+      }
+    ],
+    "calendars": [
+      {
+        "baseUid": null,
+        "exceptions": [],
+        "name": "Standard",
+        "uid": 1,
+        "week": [
+          [
+            {
+              "end": 720,
+              "start": 480
+            },
+            {
+              "end": 1020,
+              "start": 780
+            }
+          ],
+          [
+            {
+              "end": 720,
+              "start": 480
+            },
+            {
+              "end": 1020,
+              "start": 780
+            }
+          ],
+          [
+            {
+              "end": 720,
+              "start": 480
+            },
+            {
+              "end": 1020,
+              "start": 780
+            }
+          ],
+          [
+            {
+              "end": 720,
+              "start": 480
+            },
+            {
+              "end": 1020,
+              "start": 780
+            }
+          ],
+          [
+            {
+              "end": 720,
+              "start": 480
+            },
+            {
+              "end": 1020,
+              "start": 780
+            }
+          ],
+          [],
+          []
+        ],
+        "workWeeks": []
+      },
+      {
+        "baseUid": null,
+        "exceptions": [],
+        "name": "24 Hours",
+        "uid": 2,
+        "week": [
+          [
+            {
+              "end": 1440,
+              "start": 0
+            }
+          ],
+          [
+            {
+              "end": 1440,
+              "start": 0
+            }
+          ],
+          [
+            {
+              "end": 1440,
+              "start": 0
+            }
+          ],
+          [
+            {
+              "end": 1440,
+              "start": 0
+            }
+          ],
+          [
+            {
+              "end": 1440,
+              "start": 0
+            }
+          ],
+          [
+            {
+              "end": 1440,
+              "start": 0
+            }
+          ],
+          [
+            {
+              "end": 1440,
+              "start": 0
+            }
+          ]
+        ],
+        "workWeeks": []
+      },
+      {
+        "baseUid": null,
+        "exceptions": [],
+        "name": "Night Shift",
+        "uid": 3,
+        "week": [
+          [
+            {
+              "end": 1440,
+              "start": 1380
+            }
+          ],
+          [
+            {
+              "end": 180,
+              "start": 0
+            },
+            {
+              "end": 480,
+              "start": 240
+            },
+            {
+              "end": 1440,
+              "start": 1380
+            }
+          ],
+          [
+            {
+              "end": 180,
+              "start": 0
+            },
+            {
+              "end": 480,
+              "start": 240
+            },
+            {
+              "end": 1440,
+              "start": 1380
+            }
+          ],
+          [
+            {
+              "end": 180,
+              "start": 0
+            },
+            {
+              "end": 480,
+              "start": 240
+            },
+            {
+              "end": 1440,
+              "start": 1380
+            }
+          ],
+          [
+            {
+              "end": 180,
+              "start": 0
+            },
+            {
+              "end": 480,
+              "start": 240
+            },
+            {
+              "end": 1440,
+              "start": 1380
+            }
+          ],
+          [
+            {
+              "end": 180,
+              "start": 0
+            },
+            {
+              "end": 480,
+              "start": 240
+            }
+          ],
+          []
+        ],
+        "workWeeks": []
+      }
+    ],
+    "dirty": true,
+    "finish": "2026-01-26T17:00:00",
+    "full": true,
+    "overallocated": [
+      19
+    ],
+    "path": null,
+    "properties": {
+      "author": "",
+      "calendarUid": 1,
+      "company": "",
+      "criticalSlackLimit": 0,
+      "currencySymbol": "$",
+      "finish": null,
+      "manager": "",
+      "newTasksManual": false,
+      "scheduleFromFinish": false,
+      "start": "2026-01-05T08:00:00",
+      "statusDate": "2026-01-09T17:00:00",
+      "time": {
+        "daysPerMonth": 20,
+        "minutesPerDay": 480,
+        "minutesPerWeek": 2400
+      },
+      "title": "Project1"
+    },
+    "redo": null,
+    "resources": [
+      {
+        "accrueAt": "prorated",
+        "calendarUid": null,
+        "code": "",
+        "email": "",
+        "group": "",
+        "initials": "A",
+        "kind": "work",
+        "materialLabel": "",
+        "maxUnits": 1.0,
+        "name": "Ann",
+        "notes": "",
+        "rateTables": [
+          [
+            {
+              "from": null,
+              "overtime": 0.0,
+              "perUse": 0.0,
+              "standard": 0.0
+            }
+          ],
+          [
+            {
+              "from": null,
+              "overtime": 0.0,
+              "perUse": 0.0,
+              "standard": 0.0
+            }
+          ],
+          [
+            {
+              "from": null,
+              "overtime": 0.0,
+              "perUse": 0.0,
+              "standard": 0.0
+            }
+          ],
+          [
+            {
+              "from": null,
+              "overtime": 0.0,
+              "perUse": 0.0,
+              "standard": 0.0
+            }
+          ],
+          [
+            {
+              "from": null,
+              "overtime": 0.0,
+              "perUse": 0.0,
+              "standard": 0.0
+            }
+          ]
+        ],
+        "uid": 16
+      },
+      {
+        "accrueAt": "prorated",
+        "calendarUid": null,
+        "code": "",
+        "email": "",
+        "group": "",
+        "initials": "B",
+        "kind": "work",
+        "materialLabel": "",
+        "maxUnits": 1.0,
+        "name": "Bob",
+        "notes": "",
+        "rateTables": [
+          [
+            {
+              "from": null,
+              "overtime": 0.0,
+              "perUse": 0.0,
+              "standard": 0.0
+            }
+          ],
+          [
+            {
+              "from": null,
+              "overtime": 0.0,
+              "perUse": 0.0,
+              "standard": 0.0
+            }
+          ],
+          [
+            {
+              "from": null,
+              "overtime": 0.0,
+              "perUse": 0.0,
+              "standard": 0.0
+            }
+          ],
+          [
+            {
+              "from": null,
+              "overtime": 0.0,
+              "perUse": 0.0,
+              "standard": 0.0
+            }
+          ],
+          [
+            {
+              "from": null,
+              "overtime": 0.0,
+              "perUse": 0.0,
+              "standard": 0.0
+            }
+          ]
+        ],
+        "uid": 19
+      },
+      {
+        "accrueAt": "prorated",
+        "calendarUid": null,
+        "code": "",
+        "email": "",
+        "group": "",
+        "initials": "C",
+        "kind": "work",
+        "materialLabel": "",
+        "maxUnits": 1.0,
+        "name": "Carla",
+        "notes": "",
+        "rateTables": [
+          [
+            {
+              "from": null,
+              "overtime": 0.0,
+              "perUse": 0.0,
+              "standard": 0.0
+            }
+          ],
+          [
+            {
+              "from": null,
+              "overtime": 0.0,
+              "perUse": 0.0,
+              "standard": 0.0
+            }
+          ],
+          [
+            {
+              "from": null,
+              "overtime": 0.0,
+              "perUse": 0.0,
+              "standard": 0.0
+            }
+          ],
+          [
+            {
+              "from": null,
+              "overtime": 0.0,
+              "perUse": 0.0,
+              "standard": 0.0
+            }
+          ],
+          [
+            {
+              "from": null,
+              "overtime": 0.0,
+              "perUse": 0.0,
+              "standard": 0.0
+            }
+          ]
+        ],
+        "uid": 23
+      },
+      {
+        "accrueAt": "prorated",
+        "calendarUid": null,
+        "code": "",
+        "email": "",
+        "group": "",
+        "initials": "P",
+        "kind": "material",
+        "materialLabel": "",
+        "maxUnits": 1.0,
+        "name": "Primer",
+        "notes": "",
+        "rateTables": [
+          [
+            {
+              "from": null,
+              "overtime": 0.0,
+              "perUse": 0.0,
+              "standard": 0.0
+            }
+          ],
+          [
+            {
+              "from": null,
+              "overtime": 0.0,
+              "perUse": 0.0,
+              "standard": 0.0
+            }
+          ],
+          [
+            {
+              "from": null,
+              "overtime": 0.0,
+              "perUse": 0.0,
+              "standard": 0.0
+            }
+          ],
+          [
+            {
+              "from": null,
+              "overtime": 0.0,
+              "perUse": 0.0,
+              "standard": 0.0
+            }
+          ],
+          [
+            {
+              "from": null,
+              "overtime": 0.0,
+              "perUse": 0.0,
+              "standard": 0.0
+            }
+          ]
+        ],
+        "uid": 25
+      }
+    ],
+    "rows": [
+      [
+        4,
+        "",
+        ""
+      ],
+      [
+        5,
+        "",
+        "Ann"
+      ],
+      [
+        6,
+        "2",
+        "Ann,Bob"
+      ],
+      [
+        7,
+        "",
+        ""
+      ],
+      [
+        8,
+        "3",
+        "Bob"
+      ],
+      [
+        9,
+        "3",
+        "Bob"
+      ],
+      [
+        10,
+        "5",
+        "Carla,Primer[3]"
+      ],
+      [
+        11,
+        "7",
+        "Ann"
+      ],
+      [
+        12,
+        "8",
+        ""
+      ],
+      [
+        13,
+        "",
+        ""
+      ],
+      [
+        14,
+        "",
+        "Carla"
+      ],
+      [
+        15,
+        "8",
+        ""
+      ]
+    ],
+    "start": "2026-01-05T08:00:00",
+    "status": "2026-01-09T17:00:00",
+    "tasks": [
+      {
+        "active": true,
+        "actualFinish": null,
+        "actualStart": null,
+        "barColor": null,
+        "baselines": [],
+        "calc": {
+          "actualCost": 0.0,
+          "actualDuration": 864,
+          "actualWork": 864,
+          "conflict": false,
+          "cost": 0.0,
+          "costVariance": 0.0,
+          "critical": true,
+          "deadlineMissed": false,
+          "duration": 2400,
+          "durationVariance": 0,
+          "earlyFinish": "2026-01-09T17:00:00",
+          "earlyStart": "2026-01-05T08:00:00",
+          "finish": "2026-01-09T17:00:00",
+          "finishVariance": 0,
+          "fixedCost": 0.0,
+          "freeSlack": 0,
+          "id": 1,
+          "lateFinish": "2026-01-09T17:00:00",
+          "lateStart": "2026-01-05T08:00:00",
+          "milestone": false,
+          "outline": "1",
+          "overallocated": false,
+          "percentComplete": 36.0,
+          "percentWorkComplete": 25.714285714285715,
+          "remainingCost": 0.0,
+          "remainingDuration": 1536,
+          "remainingWork": 2496,
+          "start": "2026-01-05T08:00:00",
+          "startVariance": 0,
+          "summary": true,
+          "totalSlack": 0,
+          "wbs": "1",
+          "work": 3360,
+          "workVariance": 0
+        },
+        "calendarUid": null,
+        "collapsed": false,
+        "constraint": "ASAP",
+        "constraintDate": null,
+        "deadline": null,
+        "duration": {
+          "elapsed": false,
+          "estimated": true,
+          "minutes": 480,
+          "unit": "day"
+        },
+        "effortDriven": false,
+        "fixedCost": 0.0,
+        "fixedCostAccrual": "prorated",
+        "hyperlink": "",
+        "ignoreResourceCalendar": false,
+        "levelingDelay": 0,
+        "manualFinish": null,
+        "manualStart": null,
+        "milestone": false,
+        "mode": "auto",
+        "name": "Design",
+        "notes": "",
+        "outlineLevel": 1,
+        "percentComplete": 0.0,
+        "physicalPercent": null,
+        "predecessors": [],
+        "priority": 500,
+        "taskType": "fixedUnits",
+        "uid": 4,
+        "unassignedWork": 0,
+        "wbs": null
+      },
+      {
+        "active": true,
+        "actualFinish": null,
+        "actualStart": "2026-01-05T08:00:00",
+        "barColor": null,
+        "baselines": [],
+        "calc": {
+          "actualCost": 0.0,
+          "actualDuration": 864,
+          "actualWork": 864,
+          "conflict": false,
+          "cost": 0.0,
+          "costVariance": 0.0,
+          "critical": true,
+          "deadlineMissed": false,
+          "duration": 1440,
+          "durationVariance": 0,
+          "earlyFinish": "2026-01-07T17:00:00",
+          "earlyStart": "2026-01-05T08:00:00",
+          "finish": "2026-01-07T17:00:00",
+          "finishVariance": 0,
+          "fixedCost": 0.0,
+          "freeSlack": 0,
+          "id": 2,
+          "lateFinish": "2026-01-07T17:00:00",
+          "lateStart": "2026-01-05T08:00:00",
+          "milestone": false,
+          "outline": "1.1",
+          "overallocated": false,
+          "percentComplete": 60.0,
+          "percentWorkComplete": 60.0,
+          "remainingCost": 0.0,
+          "remainingDuration": 576,
+          "remainingWork": 576,
+          "start": "2026-01-05T08:00:00",
+          "startVariance": 0,
+          "summary": false,
+          "totalSlack": 0,
+          "wbs": "1.1",
+          "work": 1440,
+          "workVariance": 0
+        },
+        "calendarUid": null,
+        "collapsed": false,
+        "constraint": "ASAP",
+        "constraintDate": null,
+        "deadline": null,
+        "duration": {
+          "elapsed": false,
+          "estimated": false,
+          "minutes": 1440,
+          "unit": "day"
+        },
+        "effortDriven": false,
+        "fixedCost": 0.0,
+        "fixedCostAccrual": "prorated",
+        "hyperlink": "",
+        "ignoreResourceCalendar": false,
+        "levelingDelay": 0,
+        "manualFinish": null,
+        "manualStart": null,
+        "milestone": false,
+        "mode": "auto",
+        "name": "Sketches",
+        "notes": "",
+        "outlineLevel": 2,
+        "percentComplete": 60.0,
+        "physicalPercent": null,
+        "predecessors": [],
+        "priority": 500,
+        "taskType": "fixedUnits",
+        "uid": 5,
+        "unassignedWork": 0,
+        "wbs": null
+      },
+      {
+        "active": true,
+        "actualFinish": null,
+        "actualStart": null,
+        "barColor": null,
+        "baselines": [],
+        "calc": {
+          "actualCost": 0.0,
+          "actualDuration": 0,
+          "actualWork": 0,
+          "conflict": false,
+          "cost": 0.0,
+          "costVariance": 0.0,
+          "critical": true,
+          "deadlineMissed": false,
+          "duration": 960,
+          "durationVariance": 0,
+          "earlyFinish": "2026-01-09T17:00:00",
+          "earlyStart": "2026-01-08T08:00:00",
+          "finish": "2026-01-09T17:00:00",
+          "finishVariance": 0,
+          "fixedCost": 0.0,
+          "freeSlack": 0,
+          "id": 3,
+          "lateFinish": "2026-01-09T17:00:00",
+          "lateStart": "2026-01-08T08:00:00",
+          "milestone": false,
+          "outline": "1.2",
+          "overallocated": false,
+          "percentComplete": 0.0,
+          "percentWorkComplete": 0.0,
+          "remainingCost": 0.0,
+          "remainingDuration": 960,
+          "remainingWork": 1920,
+          "start": "2026-01-08T08:00:00",
+          "startVariance": 0,
+          "summary": false,
+          "totalSlack": 0,
+          "wbs": "1.2",
+          "work": 1920,
+          "workVariance": 0
+        },
+        "calendarUid": null,
+        "collapsed": false,
+        "constraint": "ASAP",
+        "constraintDate": null,
+        "deadline": null,
+        "duration": {
+          "elapsed": false,
+          "estimated": false,
+          "minutes": 960,
+          "unit": "day"
+        },
+        "effortDriven": false,
+        "fixedCost": 0.0,
+        "fixedCostAccrual": "prorated",
+        "hyperlink": "",
+        "ignoreResourceCalendar": false,
+        "levelingDelay": 0,
+        "manualFinish": null,
+        "manualStart": null,
+        "milestone": false,
+        "mode": "auto",
+        "name": "Review sketches",
+        "notes": "",
+        "outlineLevel": 2,
+        "percentComplete": 0.0,
+        "physicalPercent": null,
+        "predecessors": [
+          {
+            "kind": "FS",
+            "lag": {
+              "kind": "working",
+              "unit": "day",
+              "value": 0
+            },
+            "predecessor": 5
+          }
+        ],
+        "priority": 500,
+        "taskType": "fixedUnits",
+        "uid": 6,
+        "unassignedWork": 0,
+        "wbs": null
+      },
+      {
+        "active": true,
+        "actualFinish": null,
+        "actualStart": null,
+        "barColor": null,
+        "baselines": [],
+        "calc": {
+          "actualCost": 0.0,
+          "actualDuration": 0,
+          "actualWork": 0,
+          "conflict": false,
+          "cost": 0.0,
+          "costVariance": 0.0,
+          "critical": true,
+          "deadlineMissed": false,
+          "duration": 3840,
+          "durationVariance": 0,
+          "earlyFinish": "2026-01-21T17:00:00",
+          "earlyStart": "2026-01-12T08:00:00",
+          "finish": "2026-01-21T17:00:00",
+          "finishVariance": 0,
+          "fixedCost": 0.0,
+          "freeSlack": 0,
+          "id": 4,
+          "lateFinish": "2026-01-26T17:00:00",
+          "lateStart": "2026-01-12T08:00:00",
+          "milestone": false,
+          "outline": "2",
+          "overallocated": false,
+          "percentComplete": 0.0,
+          "percentWorkComplete": 0.0,
+          "remainingCost": 0.0,
+          "remainingDuration": 3840,
+          "remainingWork": 5760,
+          "start": "2026-01-12T08:00:00",
+          "startVariance": 0,
+          "summary": true,
+          "totalSlack": 0,
+          "wbs": "2",
+          "work": 5760,
+          "workVariance": 0
+        },
+        "calendarUid": null,
+        "collapsed": false,
+        "constraint": "ASAP",
+        "constraintDate": null,
+        "deadline": null,
+        "duration": {
+          "elapsed": false,
+          "estimated": true,
+          "minutes": 480,
+          "unit": "day"
+        },
+        "effortDriven": false,
+        "fixedCost": 0.0,
+        "fixedCostAccrual": "prorated",
+        "hyperlink": "",
+        "ignoreResourceCalendar": false,
+        "levelingDelay": 0,
+        "manualFinish": null,
+        "manualStart": null,
+        "milestone": false,
+        "mode": "auto",
+        "name": "Build",
+        "notes": "",
+        "outlineLevel": 1,
+        "percentComplete": 0.0,
+        "physicalPercent": null,
+        "predecessors": [],
+        "priority": 500,
+        "taskType": "fixedUnits",
+        "uid": 7,
+        "unassignedWork": 0,
+        "wbs": null
+      },
+      {
+        "active": true,
+        "actualFinish": null,
+        "actualStart": null,
+        "barColor": null,
+        "baselines": [],
+        "calc": {
+          "actualCost": 0.0,
+          "actualDuration": 0,
+          "actualWork": 0,
+          "conflict": false,
+          "cost": 0.0,
+          "costVariance": 0.0,
+          "critical": true,
+          "deadlineMissed": false,
+          "duration": 2400,
+          "durationVariance": 0,
+          "earlyFinish": "2026-01-16T17:00:00",
+          "earlyStart": "2026-01-12T08:00:00",
+          "finish": "2026-01-16T17:00:00",
+          "finishVariance": 0,
+          "fixedCost": 0.0,
+          "freeSlack": 0,
+          "id": 5,
+          "lateFinish": "2026-01-16T17:00:00",
+          "lateStart": "2026-01-12T08:00:00",
+          "milestone": false,
+          "outline": "2.1",
+          "overallocated": true,
+          "percentComplete": 0.0,
+          "percentWorkComplete": 0.0,
+          "remainingCost": 0.0,
+          "remainingDuration": 2400,
+          "remainingWork": 2400,
+          "start": "2026-01-12T08:00:00",
+          "startVariance": 0,
+          "summary": false,
+          "totalSlack": 0,
+          "wbs": "2.1",
+          "work": 2400,
+          "workVariance": 0
+        },
+        "calendarUid": null,
+        "collapsed": false,
+        "constraint": "ASAP",
+        "constraintDate": null,
+        "deadline": null,
+        "duration": {
+          "elapsed": false,
+          "estimated": false,
+          "minutes": 2400,
+          "unit": "day"
+        },
+        "effortDriven": false,
+        "fixedCost": 0.0,
+        "fixedCostAccrual": "prorated",
+        "hyperlink": "",
+        "ignoreResourceCalendar": false,
+        "levelingDelay": 0,
+        "manualFinish": null,
+        "manualStart": null,
+        "milestone": false,
+        "mode": "auto",
+        "name": "Frame",
+        "notes": "",
+        "outlineLevel": 2,
+        "percentComplete": 0.0,
+        "physicalPercent": null,
+        "predecessors": [
+          {
+            "kind": "FS",
+            "lag": {
+              "kind": "working",
+              "unit": "day",
+              "value": 0
+            },
+            "predecessor": 6
+          }
+        ],
+        "priority": 500,
+        "taskType": "fixedUnits",
+        "uid": 8,
+        "unassignedWork": 0,
+        "wbs": null
+      },
+      {
+        "active": true,
+        "actualFinish": null,
+        "actualStart": null,
+        "barColor": null,
+        "baselines": [],
+        "calc": {
+          "actualCost": 0.0,
+          "actualDuration": 0,
+          "actualWork": 0,
+          "conflict": false,
+          "cost": 0.0,
+          "costVariance": 0.0,
+          "critical": false,
+          "deadlineMissed": false,
+          "duration": 1920,
+          "durationVariance": 0,
+          "earlyFinish": "2026-01-15T17:00:00",
+          "earlyStart": "2026-01-12T08:00:00",
+          "finish": "2026-01-15T17:00:00",
+          "finishVariance": 0,
+          "fixedCost": 0.0,
+          "freeSlack": 3360,
+          "id": 6,
+          "lateFinish": "2026-01-26T17:00:00",
+          "lateStart": "2026-01-21T08:00:00",
+          "milestone": false,
+          "outline": "2.2",
+          "overallocated": true,
+          "percentComplete": 0.0,
+          "percentWorkComplete": 0.0,
+          "remainingCost": 0.0,
+          "remainingDuration": 1920,
+          "remainingWork": 1920,
+          "start": "2026-01-12T08:00:00",
+          "startVariance": 0,
+          "summary": false,
+          "totalSlack": 3360,
+          "wbs": "2.2",
+          "work": 1920,
+          "workVariance": 0
+        },
+        "calendarUid": null,
+        "collapsed": false,
+        "constraint": "ASAP",
+        "constraintDate": null,
+        "deadline": null,
+        "duration": {
+          "elapsed": false,
+          "estimated": false,
+          "minutes": 1920,
+          "unit": "day"
+        },
+        "effortDriven": false,
+        "fixedCost": 0.0,
+        "fixedCostAccrual": "prorated",
+        "hyperlink": "",
+        "ignoreResourceCalendar": false,
+        "levelingDelay": 0,
+        "manualFinish": null,
+        "manualStart": null,
+        "milestone": false,
+        "mode": "auto",
+        "name": "Wiring",
+        "notes": "",
+        "outlineLevel": 2,
+        "percentComplete": 0.0,
+        "physicalPercent": null,
+        "predecessors": [
+          {
+            "kind": "FS",
+            "lag": {
+              "kind": "working",
+              "unit": "day",
+              "value": 0
+            },
+            "predecessor": 6
+          }
+        ],
+        "priority": 500,
+        "taskType": "fixedUnits",
+        "uid": 9,
+        "unassignedWork": 0,
+        "wbs": null
+      },
+      {
+        "active": true,
+        "actualFinish": null,
+        "actualStart": null,
+        "barColor": null,
+        "baselines": [],
+        "calc": {
+          "actualCost": 0.0,
+          "actualDuration": 0,
+          "actualWork": 0,
+          "conflict": false,
+          "cost": 0.0,
+          "costVariance": 0.0,
+          "critical": true,
+          "deadlineMissed": false,
+          "duration": 1440,
+          "durationVariance": 0,
+          "earlyFinish": "2026-01-21T17:00:00",
+          "earlyStart": "2026-01-19T08:00:00",
+          "finish": "2026-01-21T17:00:00",
+          "finishVariance": 0,
+          "fixedCost": 0.0,
+          "freeSlack": 0,
+          "id": 7,
+          "lateFinish": "2026-01-21T17:00:00",
+          "lateStart": "2026-01-19T08:00:00",
+          "milestone": false,
+          "outline": "2.3",
+          "overallocated": false,
+          "percentComplete": 0.0,
+          "percentWorkComplete": 0.0,
+          "remainingCost": 0.0,
+          "remainingDuration": 1440,
+          "remainingWork": 1440,
+          "start": "2026-01-19T08:00:00",
+          "startVariance": 0,
+          "summary": false,
+          "totalSlack": 0,
+          "wbs": "2.3",
+          "work": 1440,
+          "workVariance": 0
+        },
+        "calendarUid": null,
+        "collapsed": false,
+        "constraint": "ASAP",
+        "constraintDate": null,
+        "deadline": null,
+        "duration": {
+          "elapsed": false,
+          "estimated": false,
+          "minutes": 1440,
+          "unit": "day"
+        },
+        "effortDriven": false,
+        "fixedCost": 0.0,
+        "fixedCostAccrual": "prorated",
+        "hyperlink": "",
+        "ignoreResourceCalendar": false,
+        "levelingDelay": 0,
+        "manualFinish": null,
+        "manualStart": null,
+        "milestone": false,
+        "mode": "auto",
+        "name": "Paint",
+        "notes": "",
+        "outlineLevel": 2,
+        "percentComplete": 0.0,
+        "physicalPercent": null,
+        "predecessors": [
+          {
+            "kind": "FS",
+            "lag": {
+              "kind": "working",
+              "unit": "day",
+              "value": 0
+            },
+            "predecessor": 8
+          }
+        ],
+        "priority": 500,
+        "taskType": "fixedUnits",
+        "uid": 10,
+        "unassignedWork": 0,
+        "wbs": null
+      },
+      {
+        "active": true,
+        "actualFinish": null,
+        "actualStart": null,
+        "barColor": null,
+        "baselines": [],
+        "calc": {
+          "actualCost": 0.0,
+          "actualDuration": 0,
+          "actualWork": 0,
+          "conflict": false,
+          "cost": 0.0,
+          "costVariance": 0.0,
+          "critical": true,
+          "deadlineMissed": false,
+          "duration": 480,
+          "durationVariance": 0,
+          "earlyFinish": "2026-01-22T17:00:00",
+          "earlyStart": "2026-01-22T08:00:00",
+          "finish": "2026-01-22T17:00:00",
+          "finishVariance": 0,
+          "fixedCost": 0.0,
+          "freeSlack": 0,
+          "id": 8,
+          "lateFinish": "2026-01-22T17:00:00",
+          "lateStart": "2026-01-22T08:00:00",
+          "milestone": false,
+          "outline": "3",
+          "overallocated": false,
+          "percentComplete": 0.0,
+          "percentWorkComplete": 0.0,
+          "remainingCost": 0.0,
+          "remainingDuration": 480,
+          "remainingWork": 480,
+          "start": "2026-01-22T08:00:00",
+          "startVariance": 0,
+          "summary": false,
+          "totalSlack": 0,
+          "wbs": "3",
+          "work": 480,
+          "workVariance": 0
+        },
+        "calendarUid": null,
+        "collapsed": false,
+        "constraint": "ASAP",
+        "constraintDate": null,
+        "deadline": null,
+        "duration": {
+          "elapsed": false,
+          "estimated": true,
+          "minutes": 480,
+          "unit": "day"
+        },
+        "effortDriven": false,
+        "fixedCost": 0.0,
+        "fixedCostAccrual": "prorated",
+        "hyperlink": "",
+        "ignoreResourceCalendar": false,
+        "levelingDelay": 0,
+        "manualFinish": null,
+        "manualStart": null,
+        "milestone": false,
+        "mode": "auto",
+        "name": "Inspect",
+        "notes": "",
+        "outlineLevel": 1,
+        "percentComplete": 0.0,
+        "physicalPercent": null,
+        "predecessors": [
+          {
+            "kind": "FS",
+            "lag": {
+              "kind": "working",
+              "unit": "day",
+              "value": 0
+            },
+            "predecessor": 10
+          }
+        ],
+        "priority": 500,
+        "taskType": "fixedUnits",
+        "uid": 11,
+        "unassignedWork": 0,
+        "wbs": null
+      },
+      {
+        "active": true,
+        "actualFinish": null,
+        "actualStart": null,
+        "barColor": null,
+        "baselines": [],
+        "calc": {
+          "actualCost": 0.0,
+          "actualDuration": 0,
+          "actualWork": 0,
+          "conflict": false,
+          "cost": 0.0,
+          "costVariance": 0.0,
+          "critical": false,
+          "deadlineMissed": false,
+          "duration": 0,
+          "durationVariance": 0,
+          "earlyFinish": "2026-01-22T17:00:00",
+          "earlyStart": "2026-01-22T17:00:00",
+          "finish": "2026-01-22T17:00:00",
+          "finishVariance": 0,
+          "fixedCost": 0.0,
+          "freeSlack": 960,
+          "id": 9,
+          "lateFinish": "2026-01-26T17:00:00",
+          "lateStart": "2026-01-26T17:00:00",
+          "milestone": true,
+          "outline": "4",
+          "overallocated": false,
+          "percentComplete": 0.0,
+          "percentWorkComplete": 0.0,
+          "remainingCost": 0.0,
+          "remainingDuration": 0,
+          "remainingWork": 0,
+          "start": "2026-01-22T17:00:00",
+          "startVariance": 0,
+          "summary": false,
+          "totalSlack": 960,
+          "wbs": "4",
+          "work": 0,
+          "workVariance": 0
+        },
+        "calendarUid": null,
+        "collapsed": false,
+        "constraint": "ASAP",
+        "constraintDate": null,
+        "deadline": null,
+        "duration": {
+          "elapsed": false,
+          "estimated": false,
+          "minutes": 0,
+          "unit": "day"
+        },
+        "effortDriven": false,
+        "fixedCost": 0.0,
+        "fixedCostAccrual": "prorated",
+        "hyperlink": "",
+        "ignoreResourceCalendar": false,
+        "levelingDelay": 0,
+        "manualFinish": null,
+        "manualStart": null,
+        "milestone": false,
+        "mode": "auto",
+        "name": "Handover",
+        "notes": "",
+        "outlineLevel": 1,
+        "percentComplete": 0.0,
+        "physicalPercent": null,
+        "predecessors": [
+          {
+            "kind": "FS",
+            "lag": {
+              "kind": "working",
+              "unit": "day",
+              "value": 0
+            },
+            "predecessor": 11
+          }
+        ],
+        "priority": 500,
+        "taskType": "fixedUnits",
+        "uid": 12,
+        "unassignedWork": 0,
+        "wbs": null
+      },
+      {
+        "active": true,
+        "actualFinish": null,
+        "actualStart": null,
+        "barColor": null,
+        "baselines": [],
+        "calc": {
+          "actualCost": 0.0,
+          "actualDuration": 0,
+          "actualWork": 0,
+          "conflict": false,
+          "cost": 0.0,
+          "costVariance": 0.0,
+          "critical": false,
+          "deadlineMissed": false,
+          "duration": 960,
+          "durationVariance": 0,
+          "earlyFinish": "2026-01-06T17:00:00",
+          "earlyStart": "2026-01-05T08:00:00",
+          "finish": "2026-01-06T17:00:00",
+          "finishVariance": 0,
+          "fixedCost": 0.0,
+          "freeSlack": 6720,
+          "id": 10,
+          "lateFinish": "2026-01-26T17:00:00",
+          "lateStart": "2026-01-23T08:00:00",
+          "milestone": false,
+          "outline": "5",
+          "overallocated": false,
+          "percentComplete": 0.0,
+          "percentWorkComplete": 0.0,
+          "remainingCost": 0.0,
+          "remainingDuration": 960,
+          "remainingWork": 0,
+          "start": "2026-01-05T08:00:00",
+          "startVariance": 0,
+          "summary": false,
+          "totalSlack": 6720,
+          "wbs": "5",
+          "work": 0,
+          "workVariance": 0
+        },
+        "calendarUid": null,
+        "collapsed": false,
+        "constraint": "ASAP",
+        "constraintDate": null,
+        "deadline": null,
+        "duration": {
+          "elapsed": false,
+          "estimated": false,
+          "minutes": 960,
+          "unit": "day"
+        },
+        "effortDriven": false,
+        "fixedCost": 0.0,
+        "fixedCostAccrual": "prorated",
+        "hyperlink": "",
+        "ignoreResourceCalendar": false,
+        "levelingDelay": 0,
+        "manualFinish": null,
+        "manualStart": null,
+        "milestone": false,
+        "mode": "auto",
+        "name": "Order parts",
+        "notes": "",
+        "outlineLevel": 1,
+        "percentComplete": 0.0,
+        "physicalPercent": null,
+        "predecessors": [],
+        "priority": 500,
+        "taskType": "fixedUnits",
+        "uid": 13,
+        "unassignedWork": 0,
+        "wbs": null
+      },
+      {
+        "active": true,
+        "actualFinish": null,
+        "actualStart": null,
+        "barColor": null,
+        "baselines": [],
+        "calc": {
+          "actualCost": 0.0,
+          "actualDuration": 0,
+          "actualWork": 0,
+          "conflict": false,
+          "cost": 0.0,
+          "costVariance": 0.0,
+          "critical": false,
+          "deadlineMissed": false,
+          "duration": 2880,
+          "durationVariance": 0,
+          "earlyFinish": "2026-01-14T17:00:00",
+          "earlyStart": "2026-01-05T08:00:00",
+          "finish": "2026-01-14T17:00:00",
+          "finishVariance": 0,
+          "fixedCost": 0.0,
+          "freeSlack": 3840,
+          "id": 11,
+          "lateFinish": "2026-01-26T17:00:00",
+          "lateStart": "2026-01-15T08:00:00",
+          "milestone": false,
+          "outline": "6",
+          "overallocated": false,
+          "parts": [
+            {
+              "finish": "2026-01-07T17:00:00",
+              "start": "2026-01-05T08:00:00"
+            },
+            {
+              "finish": "2026-01-14T17:00:00",
+              "start": "2026-01-12T08:00:00"
+            }
+          ],
+          "percentComplete": 0.0,
+          "percentWorkComplete": 0.0,
+          "remainingCost": 0.0,
+          "remainingDuration": 2880,
+          "remainingWork": 2880,
+          "start": "2026-01-05T08:00:00",
+          "startVariance": 0,
+          "summary": false,
+          "totalSlack": 3840,
+          "wbs": "6",
+          "work": 2880,
+          "workVariance": 0
+        },
+        "calendarUid": null,
+        "collapsed": false,
+        "constraint": "ASAP",
+        "constraintDate": null,
+        "deadline": null,
+        "duration": {
+          "elapsed": false,
+          "estimated": false,
+          "minutes": 2880,
+          "unit": "day"
+        },
+        "effortDriven": false,
+        "fixedCost": 0.0,
+        "fixedCostAccrual": "prorated",
+        "hyperlink": "",
+        "ignoreResourceCalendar": false,
+        "levelingDelay": 0,
+        "manualFinish": null,
+        "manualStart": null,
+        "milestone": false,
+        "mode": "auto",
+        "name": "Write manual",
+        "notes": "",
+        "outlineLevel": 1,
+        "percentComplete": 0.0,
+        "physicalPercent": null,
+        "predecessors": [],
+        "priority": 500,
+        "splits": [
+          {
+            "after": 1440,
+            "gap": 960
+          }
+        ],
+        "taskType": "fixedUnits",
+        "uid": 14,
+        "unassignedWork": 0,
+        "wbs": null
+      },
+      {
+        "active": true,
+        "actualFinish": null,
+        "actualStart": null,
+        "barColor": null,
+        "baselines": [],
+        "calc": {
+          "actualCost": 0.0,
+          "actualDuration": 0,
+          "actualWork": 0,
+          "conflict": false,
+          "cost": 0.0,
+          "costVariance": 0.0,
+          "critical": true,
+          "deadlineMissed": false,
+          "duration": 960,
+          "durationVariance": 0,
+          "earlyFinish": "2026-01-26T17:00:00",
+          "earlyStart": "2026-01-23T08:00:00",
+          "finish": "2026-01-26T17:00:00",
+          "finishVariance": 0,
+          "fixedCost": 0.0,
+          "freeSlack": 0,
+          "id": 12,
+          "lateFinish": "2026-01-26T17:00:00",
+          "lateStart": "2026-01-23T08:00:00",
+          "milestone": false,
+          "outline": "7",
+          "overallocated": false,
+          "percentComplete": 0.0,
+          "percentWorkComplete": 0.0,
+          "remainingCost": 0.0,
+          "remainingDuration": 960,
+          "remainingWork": 0,
+          "start": "2026-01-23T08:00:00",
+          "startVariance": 0,
+          "summary": false,
+          "totalSlack": 0,
+          "wbs": "7",
+          "work": 0,
+          "workVariance": 0
+        },
+        "calendarUid": null,
+        "collapsed": false,
+        "constraint": "ASAP",
+        "constraintDate": null,
+        "deadline": null,
+        "duration": {
+          "elapsed": false,
+          "estimated": false,
+          "minutes": 960,
+          "unit": "day"
+        },
+        "effortDriven": false,
+        "fixedCost": 0.0,
+        "fixedCostAccrual": "prorated",
+        "hyperlink": "",
+        "ignoreResourceCalendar": false,
+        "levelingDelay": 0,
+        "manualFinish": null,
+        "manualStart": null,
+        "milestone": false,
+        "mode": "auto",
+        "name": "Train users",
+        "notes": "",
+        "outlineLevel": 1,
+        "percentComplete": 0.0,
+        "physicalPercent": null,
+        "predecessors": [
+          {
+            "kind": "FS",
+            "lag": {
+              "kind": "working",
+              "unit": "day",
+              "value": 0
+            },
+            "predecessor": 11
+          }
+        ],
+        "priority": 500,
+        "taskType": "fixedUnits",
+        "uid": 15,
+        "unassignedWork": 0,
+        "wbs": null
+      }
+    ],
+    "undo": "Project information",
+    "warnings": []
+  },
+  "team": {
+    "rows": [
+      {
+        "items": [
+          {
+            "assignment": 17,
+            "lane": 0,
+            "task": 5
+          },
+          {
+            "assignment": 18,
+            "lane": 0,
+            "task": 6
+          },
+          {
+            "assignment": 27,
+            "lane": 0,
+            "task": 11
+          }
+        ],
+        "lanes": 1,
+        "over": [],
+        "resource": 16
+      },
+      {
+        "items": [
+          {
+            "assignment": 20,
+            "lane": 0,
+            "task": 6
+          },
+          {
+            "assignment": 21,
+            "lane": 0,
+            "task": 8
+          },
+          {
+            "assignment": 22,
+            "lane": 1,
+            "task": 9
+          }
+        ],
+        "lanes": 2,
+        "over": [
+          [
+            "2026-01-12T08:00:00",
+            "2026-01-12T12:00:00"
+          ],
+          [
+            "2026-01-12T13:00:00",
+            "2026-01-12T17:00:00"
+          ],
+          [
+            "2026-01-13T08:00:00",
+            "2026-01-13T12:00:00"
+          ],
+          [
+            "2026-01-13T13:00:00",
+            "2026-01-13T17:00:00"
+          ],
+          [
+            "2026-01-14T08:00:00",
+            "2026-01-14T12:00:00"
+          ],
+          [
+            "2026-01-14T13:00:00",
+            "2026-01-14T17:00:00"
+          ],
+          [
+            "2026-01-15T08:00:00",
+            "2026-01-15T12:00:00"
+          ],
+          [
+            "2026-01-15T13:00:00",
+            "2026-01-15T17:00:00"
+          ]
+        ],
+        "resource": 19
+      },
+      {
+        "items": [
+          {
+            "assignment": 24,
+            "lane": 0,
+            "task": 10
+          },
+          {
+            "assignment": 28,
+            "lane": 0,
+            "task": 14
+          }
+        ],
+        "lanes": 1,
+        "over": [],
+        "resource": 23
+      }
+    ],
+    "unassigned": {
+      "items": [
+        {
+          "lane": 0,
+          "task": 12
+        },
+        {
+          "lane": 0,
+          "task": 13
+        },
+        {
+          "lane": 1,
+          "task": 15
+        }
+      ],
+      "lanes": 2
+    }
+  },
+  "usage": {
+    "capacity": {
+      "16": [
+        [
+          "2026-01-05",
+          480.0
+        ],
+        [
+          "2026-01-06",
+          480.0
+        ],
+        [
+          "2026-01-07",
+          480.0
+        ],
+        [
+          "2026-01-08",
+          480.0
+        ],
+        [
+          "2026-01-09",
+          480.0
+        ],
+        [
+          "2026-01-10",
+          0.0
+        ],
+        [
+          "2026-01-11",
+          0.0
+        ],
+        [
+          "2026-01-12",
+          480.0
+        ],
+        [
+          "2026-01-13",
+          480.0
+        ],
+        [
+          "2026-01-14",
+          480.0
+        ],
+        [
+          "2026-01-15",
+          480.0
+        ],
+        [
+          "2026-01-16",
+          480.0
+        ],
+        [
+          "2026-01-17",
+          0.0
+        ],
+        [
+          "2026-01-18",
+          0.0
+        ],
+        [
+          "2026-01-19",
+          480.0
+        ],
+        [
+          "2026-01-20",
+          480.0
+        ],
+        [
+          "2026-01-21",
+          480.0
+        ],
+        [
+          "2026-01-22",
+          480.0
+        ]
+      ],
+      "19": [
+        [
+          "2026-01-05",
+          480.0
+        ],
+        [
+          "2026-01-06",
+          480.0
+        ],
+        [
+          "2026-01-07",
+          480.0
+        ],
+        [
+          "2026-01-08",
+          480.0
+        ],
+        [
+          "2026-01-09",
+          480.0
+        ],
+        [
+          "2026-01-10",
+          0.0
+        ],
+        [
+          "2026-01-11",
+          0.0
+        ],
+        [
+          "2026-01-12",
+          480.0
+        ],
+        [
+          "2026-01-13",
+          480.0
+        ],
+        [
+          "2026-01-14",
+          480.0
+        ],
+        [
+          "2026-01-15",
+          480.0
+        ],
+        [
+          "2026-01-16",
+          480.0
+        ],
+        [
+          "2026-01-17",
+          0.0
+        ],
+        [
+          "2026-01-18",
+          0.0
+        ],
+        [
+          "2026-01-19",
+          480.0
+        ],
+        [
+          "2026-01-20",
+          480.0
+        ],
+        [
+          "2026-01-21",
+          480.0
+        ],
+        [
+          "2026-01-22",
+          480.0
+        ]
+      ],
+      "23": [
+        [
+          "2026-01-05",
+          480.0
+        ],
+        [
+          "2026-01-06",
+          480.0
+        ],
+        [
+          "2026-01-07",
+          480.0
+        ],
+        [
+          "2026-01-08",
+          480.0
+        ],
+        [
+          "2026-01-09",
+          480.0
+        ],
+        [
+          "2026-01-10",
+          0.0
+        ],
+        [
+          "2026-01-11",
+          0.0
+        ],
+        [
+          "2026-01-12",
+          480.0
+        ],
+        [
+          "2026-01-13",
+          480.0
+        ],
+        [
+          "2026-01-14",
+          480.0
+        ],
+        [
+          "2026-01-15",
+          480.0
+        ],
+        [
+          "2026-01-16",
+          480.0
+        ],
+        [
+          "2026-01-17",
+          0.0
+        ],
+        [
+          "2026-01-18",
+          0.0
+        ],
+        [
+          "2026-01-19",
+          480.0
+        ],
+        [
+          "2026-01-20",
+          480.0
+        ],
+        [
+          "2026-01-21",
+          480.0
+        ],
+        [
+          "2026-01-22",
+          480.0
+        ]
+      ]
+    },
+    "overallocations": [
+      {
+        "finish": "2026-01-12T12:00:00",
+        "resource": 19,
+        "start": "2026-01-12T08:00:00",
+        "tasks": [
+          8,
+          9
+        ],
+        "units": 2.0
+      },
+      {
+        "finish": "2026-01-12T17:00:00",
+        "resource": 19,
+        "start": "2026-01-12T13:00:00",
+        "tasks": [
+          8,
+          9
+        ],
+        "units": 2.0
+      },
+      {
+        "finish": "2026-01-13T12:00:00",
+        "resource": 19,
+        "start": "2026-01-13T08:00:00",
+        "tasks": [
+          8,
+          9
+        ],
+        "units": 2.0
+      },
+      {
+        "finish": "2026-01-13T17:00:00",
+        "resource": 19,
+        "start": "2026-01-13T13:00:00",
+        "tasks": [
+          8,
+          9
+        ],
+        "units": 2.0
+      },
+      {
+        "finish": "2026-01-14T12:00:00",
+        "resource": 19,
+        "start": "2026-01-14T08:00:00",
+        "tasks": [
+          8,
+          9
+        ],
+        "units": 2.0
+      },
+      {
+        "finish": "2026-01-14T17:00:00",
+        "resource": 19,
+        "start": "2026-01-14T13:00:00",
+        "tasks": [
+          8,
+          9
+        ],
+        "units": 2.0
+      },
+      {
+        "finish": "2026-01-15T12:00:00",
+        "resource": 19,
+        "start": "2026-01-15T08:00:00",
+        "tasks": [
+          8,
+          9
+        ],
+        "units": 2.0
+      },
+      {
+        "finish": "2026-01-15T17:00:00",
+        "resource": 19,
+        "start": "2026-01-15T13:00:00",
+        "tasks": [
+          8,
+          9
+        ],
+        "units": 2.0
+      }
+    ],
+    "work": {
+      "17": [
+        [
+          "2026-01-05",
+          480.0,
+          480.0,
+          0.0
+        ],
+        [
+          "2026-01-06",
+          480.0,
+          384.0,
+          0.0
+        ],
+        [
+          "2026-01-07",
+          480.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "18": [
+        [
+          "2026-01-08",
+          480.0,
+          0.0,
+          0.0
+        ],
+        [
+          "2026-01-09",
+          480.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "20": [
+        [
+          "2026-01-08",
+          480.0,
+          0.0,
+          0.0
+        ],
+        [
+          "2026-01-09",
+          480.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "21": [
+        [
+          "2026-01-12",
+          480.0,
+          0.0,
+          0.0
+        ],
+        [
+          "2026-01-13",
+          480.0,
+          0.0,
+          0.0
+        ],
+        [
+          "2026-01-14",
+          480.0,
+          0.0,
+          0.0
+        ],
+        [
+          "2026-01-15",
+          480.0,
+          0.0,
+          0.0
+        ],
+        [
+          "2026-01-16",
+          480.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "22": [
+        [
+          "2026-01-12",
+          480.0,
+          0.0,
+          0.0
+        ],
+        [
+          "2026-01-13",
+          480.0,
+          0.0,
+          0.0
+        ],
+        [
+          "2026-01-14",
+          480.0,
+          0.0,
+          0.0
+        ],
+        [
+          "2026-01-15",
+          480.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "24": [
+        [
+          "2026-01-19",
+          480.0,
+          0.0,
+          0.0
+        ],
+        [
+          "2026-01-20",
+          480.0,
+          0.0,
+          0.0
+        ],
+        [
+          "2026-01-21",
+          480.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "27": [
+        [
+          "2026-01-22",
+          480.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "28": [
+        [
+          "2026-01-05",
+          480.0,
+          0.0,
+          0.0
+        ],
+        [
+          "2026-01-06",
+          480.0,
+          0.0,
+          0.0
+        ],
+        [
+          "2026-01-07",
+          480.0,
+          0.0,
+          0.0
+        ],
+        [
+          "2026-01-12",
+          480.0,
+          0.0,
+          0.0
+        ],
+        [
+          "2026-01-13",
+          480.0,
+          0.0,
+          0.0
+        ],
+        [
+          "2026-01-14",
+          480.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  }
+}
