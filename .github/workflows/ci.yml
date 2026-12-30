@@ -1,6 +1,5 @@
 # Checks every push and pull request on Windows, Linux and macOS, and builds the Windows installer.
-# On Linux and macOS this says that everything builds and that the tests pass; nobody has looked at
-# the window there yet, and there is no package for them.
+# packages.yml builds the packages for Linux and macOS and tries the window there.
 name: CI
 
 on:

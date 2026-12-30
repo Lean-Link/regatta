@@ -83,11 +83,14 @@ cargo build --release
 ```
 
 The program is `target/release/regatta.exe`. Build the UI first: it is embedded in the program.
-On Linux and macOS it builds and its tests pass; Linux needs the libraries that `.github/workflows/ci.yml`
-installs. Nobody has looked at the window there yet, and there is no package for them.
+Linux needs the libraries that `.github/workflows/ci.yml` installs.
 
-`bash scripts/installer.sh` builds a Windows setup file, `target/release/bundle/nsis/Regatta_0.2.0_x64-setup.exe`.
-It installs for the current user and needs no administrator rights. It adds the program to Windows' "Open with" list for `.mpp` files
+`bash scripts/installer.sh` builds what people install, for the system it runs on, in `target/release/bundle`: on
+Linux a `.deb` and an `.rpm` package, on a Mac a disk image for that kind of Mac, on Windows a setup file. All bring
+the MCP server, the converter and the licences along. `.github/workflows/packages.yml` builds those for Linux and macOS
+and tries them: the installed program opens an `.mpp`, changes it, saves it and closes.
+
+The Windows setup file installs for the current user and needs no administrator rights. It adds the program to Windows' "Open with" list for `.mpp` files
 and leaves a double-click on them as it is. The licences of all libraries go along. It is not signed, so Windows
 warns that the publisher is unknown.
 
@@ -177,7 +180,7 @@ bash scripts/check.sh       # lints and tests for every crate, side by side
 cd ui && npm run typecheck
 cd ui && npm test           # the tests of the interface
 bash scripts/serve.sh       # the real backend and UI in a browser, for testing
-bash scripts/installer.sh   # the Windows setup file, in target/release/bundle/nsis
+bash scripts/installer.sh   # the setup file or packages for this system, in target/release/bundle
 node scripts/record-demo.mjs && python scripts/demo-gif.py   # the picture at the top of this page
 cargo deny check            # known faults and licences of the libraries (cargo install cargo-deny --locked)
 ```
