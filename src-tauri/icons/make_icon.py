@@ -1,4 +1,4 @@
-"""Draws the Regatta icon and writes it as icon.svg, icon.png and icon.ico, all from the shapes below.
+"""Draws the Regatta icon and writes it as icon.svg, icon.png, icon.ico and icon.icns (for macOS), all from the shapes below.
 
 Three boats in lanes, each further along than the one above: the bars of a Gantt chart as hulls.
 Lean-Link's gold and ink, as on the Catamaran icon. The sails of the two boats behind are ink at 55%,
@@ -43,11 +43,11 @@ def sample(px, py):
     return colour
 
 
-def pixel(x, y):
+def pixel(x, y, n):
     total, covered = [0.0, 0.0, 0.0], 0
     for i in range(FINE):
         for j in range(FINE):
-            colour = sample((x + (i + 0.5) / FINE) * 100 / N, (y + (j + 0.5) / FINE) * 100 / N)
+            colour = sample((x + (i + 0.5) / FINE) * 100 / n, (y + (j + 0.5) / FINE) * 100 / n)
             if colour:
                 covered += 1
                 total = [t + c for t, c in zip(total, colour)]
@@ -72,10 +72,17 @@ def svg():
     return "\n".join(lines + ["</svg>", ""])
 
 
-raw = b"".join(b"\0" + bytes(c for x in range(N) for c in pixel(x, y)) for y in range(N))
-chunk = lambda t, d: struct.pack(">I", len(d)) + t + d + struct.pack(">I", zlib.crc32(t + d))
-png = b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", N, N, 8, 6, 0, 0, 0)) + chunk(b"IDAT", zlib.compress(raw, 9)) + chunk(b"IEND", b"")
+def png(n):
+    raw = b"".join(b"\0" + bytes(c for x in range(n) for c in pixel(x, y, n)) for y in range(n))
+    chunk = lambda t, d: struct.pack(">I", len(d)) + t + d + struct.pack(">I", zlib.crc32(t + d))
+    return b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", n, n, 8, 6, 0, 0, 0)) + chunk(b"IDAT", zlib.compress(raw, 9)) + chunk(b"IEND", b"")
+
+
 here = Path(sys.argv[0]).parent
+usual = png(N)
 (here / "icon.svg").write_text(svg(), encoding="utf-8", newline="\n")
-(here / "icon.png").write_bytes(png)
-(here / "icon.ico").write_bytes(struct.pack("<HHH", 0, 1, 1) + struct.pack("<BBBBHHII", 0, 0, 0, 0, 1, 32, len(png), 22) + png)
+(here / "icon.png").write_bytes(usual)
+(here / "icon.ico").write_bytes(struct.pack("<HHH", 0, 1, 1) + struct.pack("<BBBBHHII", 0, 0, 0, 0, 1, 32, len(usual), 22) + usual)
+# The names are Apple's for 128, 256 and 512 pixels a side.
+sizes = b"".join(t + struct.pack(">I", len(p) + 8) + p for t, p in ((b"ic07", png(128)), (b"ic08", usual), (b"ic09", png(512))))
+(here / "icon.icns").write_bytes(b"icns" + struct.pack(">I", len(sizes) + 8) + sizes)

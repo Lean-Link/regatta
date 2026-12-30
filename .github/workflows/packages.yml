@@ -1,0 +1,156 @@
+# Builds the packages for Linux and macOS and tries each one: it is installed as a person would, and the installed program
+# opens a plan, changes it and saves it (scripts/linux-smoke.sh, scripts/macos-smoke.sh). The packages and the pictures of
+# the window are kept with the run; a release gets the packages from there. The Windows setup file is built by ci.yml.
+name: Packages
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [packages]
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: packages-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: 0
+
+jobs:
+  linux:
+    name: Linux
+    # The oldest Ubuntu that GitHub offers: a program built here also runs on newer systems.
+    runs-on: ubuntu-22.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Libraries for the window
+        timeout-minutes: 10
+        run: |
+          sudo rm -f /var/lib/man-db/auto-update
+          sudo apt-get -o DPkg::Lock::Timeout=120 update
+          sudo env DEBIAN_FRONTEND=noninteractive NEEDRESTART_MODE=a apt-get -o DPkg::Lock::Timeout=120 install -y --no-install-recommends \
+            libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev librsvg2-dev libxdo-dev libssl-dev \
+            rpm xvfb openbox xdotool imagemagick dbus-x11
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: ui/package-lock.json
+      - name: Rust
+        run: rustup toolchain install stable --profile minimal && rustup default stable
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            target
+          key: packages-ubuntu-22.04-${{ hashFiles('Cargo.lock') }}
+          restore-keys: packages-ubuntu-22.04-
+      - name: Build the packages
+        run: |
+          rm -rf target/release/bundle
+          bash scripts/installer.sh
+          mkdir -p "$RUNNER_TEMP/packages"
+          cp target/release/bundle/deb/*.deb target/release/bundle/rpm/*.rpm "$RUNNER_TEMP/packages/"
+          cd "$RUNNER_TEMP/packages" && sha256sum * | tee SHA256SUMS-linux.txt
+      - name: Keep the packages
+        uses: actions/upload-artifact@v4
+        with:
+          name: Regatta-linux
+          path: ${{ runner.temp }}/packages/
+          if-no-files-found: error
+      - name: What the packages hold and ask for
+        run: |
+          cd "$RUNNER_TEMP/packages"
+          dpkg-deb --info *.deb && dpkg-deb --contents *.deb
+          rpm -qip *.rpm && rpm -qlp *.rpm && rpm -qRp *.rpm
+      - name: Install the .deb and use the program
+        run: |
+          sudo apt-get install -y "$RUNNER_TEMP"/packages/*.deb
+          bash scripts/linux-smoke.sh "$RUNNER_TEMP/pictures"
+      # The window was tried above; this says that the package installs on Fedora and that its programs run there.
+      - name: Install the .rpm on Fedora
+        if: always()
+        run: |
+          docker run --rm -v "$RUNNER_TEMP/packages:/packages:ro" -v "$PWD/scripts:/scripts:ro" fedora:latest bash -euc '
+            cat /etc/fedora-release
+            dnf install -y -q /packages/*.rpm
+            ldd /usr/bin/regatta | (! grep "not found")
+            state=0; fail() { echo "::error::$1"; state=1; }
+            mcp=regatta-mcp cli=regatta-cli
+            . /scripts/smoke-plan.sh
+            make_plan /tmp/House.mpp
+            finish_is /tmp/House.mpp 2027-07-29 "The new plan is not as it should be"
+            exit $state'
+      - name: Keep the pictures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pictures-linux
+          path: ${{ runner.temp }}/pictures/
+
+  macos:
+    name: macOS (${{ matrix.name }})
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: Apple processor, runner: macos-15 }
+          - { name: Intel processor, runner: macos-15-intel }
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: ui/package-lock.json
+      - name: Rust
+        run: rustup toolchain install stable --profile minimal && rustup default stable
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            target
+          key: packages-${{ matrix.runner }}-${{ hashFiles('Cargo.lock') }}
+          restore-keys: packages-${{ matrix.runner }}-
+      - name: Build the disk image
+        run: |
+          rm -rf target/release/bundle
+          bash scripts/installer.sh
+          mkdir -p "$RUNNER_TEMP/packages"
+          cp target/release/bundle/dmg/*.dmg "$RUNNER_TEMP/packages/"
+          cd "$RUNNER_TEMP/packages" && shasum -a 256 *.dmg | tee "SHA256SUMS-macos-$(uname -m).txt"
+      - name: Keep the disk image
+        uses: actions/upload-artifact@v4
+        with:
+          name: Regatta-macos-${{ matrix.runner }}
+          path: ${{ runner.temp }}/packages/
+          if-no-files-found: error
+      - name: Open the disk image and copy the app to Applications
+        run: |
+          hdiutil attach -nobrowse -readonly -mountpoint "$RUNNER_TEMP/volume" "$RUNNER_TEMP"/packages/*.dmg
+          cp -R "$RUNNER_TEMP/volume/Regatta.app" /Applications/
+          hdiutil detach "$RUNNER_TEMP/volume"
+          find /Applications/Regatta.app | sort
+          plutil -p /Applications/Regatta.app/Contents/Info.plist
+          codesign --verify --deep --strict --verbose=2 /Applications/Regatta.app
+      - name: Use the app
+        run: bash scripts/macos-smoke.sh /Applications/Regatta.app "$RUNNER_TEMP/pictures"
+      - name: Keep the pictures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pictures-${{ matrix.runner }}
+          path: ${{ runner.temp }}/pictures/

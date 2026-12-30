@@ -13,7 +13,7 @@
   "bundle": {
     "active": true,
     "targets": ["nsis"],
-    "icon": ["icons/icon.png", "icons/icon.ico"],
+    "icon": ["icons/icon.png", "icons/icon.ico", "icons/icon.icns"],
     "publisher": "Lean-Link",
     "shortDescription": "Project planning",
     "license": "MIT OR Apache-2.0"
