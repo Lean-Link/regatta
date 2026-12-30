@@ -2,9 +2,9 @@
 
 What a user notices, newest first. The reasons are in [DECISIONS.md](DECISIONS.md).
 
-## Unreleased
+## 0.2.0, 2026-12-30
 
-This will be the first version that is published.
+The first version that is published. Changes are named against 0.1.0, which was not.
 
 ### Changed
 
@@ -17,6 +17,10 @@ This will be the first version that is published.
 
 ### Added
 
+- Opens `.mpp` files saved by Project 2010 or newer, and says what it could not show.
+- Saves `.mpp` files: Ctrl+S to the file that was opened, File > Save As to a new one. The first time, the file as it
+  was is kept beside it.
+- The setup file adds the program to "Open with" for `.mpp` files, and brings the licences of all libraries.
 - `regatta-cli`, a converter for the command line: `.mpp`, XML, JSON and `.regatta` to those formats and to CSV,
   SVG and PDF, without the window. The setup file installs it.
 - The MCP server reads calendars, a resource with all its rates, a task's path and work over time, and handles
@@ -31,18 +35,6 @@ This will be the first version that is published.
 - Security: a newer SQLite. The old one could hand out leftover memory when a made-up `.regatta` file was opened with
   a made-up `-wal` file beside it (CVE-2026-119375).
 - On Linux and macOS, a resource pool or subproject that a plan names by a Windows path is found beside the plan.
-
-## 0.2.0, 2026-12-28 (not published)
-
-### Added
-
-- Opens `.mpp` files saved by Project 2010 or newer, and says what it could not show.
-- Saves `.mpp` files: Ctrl+S to the file that was opened, File > Save As to a new one. The first time, the file as it
-  was is kept beside it.
-- The setup file adds the program to "Open with" for `.mpp` files, and brings the licences of all libraries.
-
-### Fixed
-
 - Undo and redo that could be refused after inserting or unlinking tasks.
 
 ## 0.1.0, 2026-12-26 (not published)

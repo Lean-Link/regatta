@@ -51,7 +51,7 @@ Where the code for something is, says the table in the [README](README.md#develo
   written over without its old state being kept or the user having agreed.
 - **New libraries** need a licence that `deny.toml` allows. `cargo deny check` tells you.
 - **Choices** that someone may later ask about get a row at the end of [DECISIONS.md](DECISIONS.md), with
-  the reason. What a user notices gets a line in [CHANGELOG.md](CHANGELOG.md) under "Unreleased".
+  the reason. What a user notices gets a line in [CHANGELOG.md](CHANGELOG.md) under "Unreleased", a heading above the newest version.
 - Write the texts of the interface in plain English.
 
 ## Licence of what you send

@@ -9,6 +9,12 @@ too, through the MCP server that comes with it.
 Regatta is free and open source, from [Lean-Link](https://lean-link.com). It is written in Rust
 with [Tauri 2](https://tauri.app) and a React interface, and licensed MIT or Apache-2.0.
 
+**[Download Regatta for Windows](https://github.com/Lean-Link/regatta/releases/download/v0.2.0/Regatta_0.2.0_x64-setup.exe)**
+(version 0.2.0, 10 MB) · [all versions](https://github.com/Lean-Link/regatta/releases)
+
+It installs for your Windows account only and needs no administrator rights. It is not signed, so Windows may say
+that it protected your PC: choose **More info**, then **Run anyway**.
+
 ![A plan from an .mpp file on the Gantt chart; the critical path is shown, a task is made longer and the finish moves, the Inspector says what decides a start, and leveling takes away a person's double work](docs/images/demo.gif)
 
 *Recorded from the program itself. The plan is one of its starter templates, saved as `.mpp` and
