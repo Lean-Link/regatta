@@ -2,6 +2,18 @@
 
 What a user notices, newest first. The reasons are in [DECISIONS.md](DECISIONS.md).
 
+## 0.2.1, 2026-12-30
+
+### Added
+
+- Packages for Linux (`.deb` and `.rpm`) and for macOS (a disk image for Apple and one for Intel processors), with the
+  MCP server and the converter in them. The [README](README.md#install) says how to install them and how far they were
+  tried.
+
+### Fixed
+
+- The sign over the task sheet's first column was an empty box on Linux.
+
 ## 0.2.0, 2026-12-30
 
 The first version that is published. Changes are named against 0.1.0, which was not.

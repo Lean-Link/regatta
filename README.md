@@ -9,18 +9,18 @@ too, through the MCP server that comes with it.
 Regatta is free and open source, from [Lean-Link](https://lean-link.com). It is written in Rust
 with [Tauri 2](https://tauri.app) and a React interface, and licensed MIT or Apache-2.0.
 
-**[Download Regatta for Windows](https://github.com/Lean-Link/regatta/releases/download/v0.2.0/Regatta_0.2.0_x64-setup.exe)**
-(version 0.2.0, 10 MB) · [all versions](https://github.com/Lean-Link/regatta/releases)
+**Download version 0.2.1**: [Windows](https://github.com/Lean-Link/regatta/releases/download/v0.2.1/Regatta_0.2.1_x64-setup.exe) ·
+Linux [.deb](https://github.com/Lean-Link/regatta/releases/download/v0.2.1/Regatta_0.2.1_amd64.deb) or [.rpm](https://github.com/Lean-Link/regatta/releases/download/v0.2.1/Regatta-0.2.1-1.x86_64.rpm) ·
+Mac with an [Apple processor](https://github.com/Lean-Link/regatta/releases/download/v0.2.1/Regatta_0.2.1_aarch64.dmg) or an [Intel processor](https://github.com/Lean-Link/regatta/releases/download/v0.2.1/Regatta_0.2.1_x64.dmg)
 
-It installs for your Windows account only and needs no administrator rights. It is not signed, so Windows may say
-that it protected your PC: choose **More info**, then **Run anyway**.
+[How to install it](#install), with what Windows and macOS say the first time · [all versions](https://github.com/Lean-Link/regatta/releases)
 
 ![A plan from an .mpp file on the Gantt chart; the critical path is shown, a task is made longer and the finish moves, the Inspector says what decides a start, and leveling takes away a person's double work](docs/images/demo.gif)
 
 *Recorded from the program itself. The plan is one of its starter templates, saved as `.mpp` and
 opened again.*
 
-> **Version 0.2, for Windows.** New is that it opens and saves `.mpp` files ([below](#files-from-microsoft-project)). The scheduling engine, the file handling and the interface are covered
+> **Version 0.2, for Windows, Linux and macOS.** New is that it opens and saves `.mpp` files ([below](#files-from-microsoft-project)). The scheduling engine, the file handling and the interface are covered
 > by tests. Files were exchanged with Microsoft Project in both directions between 2026-12-22 and
 > 2026-12-24: a 30-task export opened there and a 110-task plan it saved opened here, and the values
 > matched except one task's variance. A plan it saved with costs, progress and two baselines read back
@@ -29,6 +29,33 @@ opened again.*
 > same dates and lengths there, but it reports the regular work differently.
 > [PARITY.md](PARITY.md) (Files) lists what is not kept. Opening one of its files says what was left
 > out. Keep copies of plans that matter.
+
+## Install
+
+**Windows 11.** Run [the setup file](https://github.com/Lean-Link/regatta/releases/download/v0.2.1/Regatta_0.2.1_x64-setup.exe) (10 MB). It installs for your Windows
+account only and needs no administrator rights. It is not signed, so Windows may say that it protected your PC: choose
+**More info**, then **Run anyway**.
+
+**Linux**, for 64-bit Intel and AMD processors (16 MB):
+
+- Debian 12, Ubuntu 22.04 and newer: get [the .deb package](https://github.com/Lean-Link/regatta/releases/download/v0.2.1/Regatta_0.2.1_amd64.deb), then
+  `sudo apt install ./Regatta_0.2.1_amd64.deb` in the folder it is in.
+- Fedora: get [the .rpm package](https://github.com/Lean-Link/regatta/releases/download/v0.2.1/Regatta-0.2.1-1.x86_64.rpm), then
+  `sudo dnf install ./Regatta-0.2.1-1.x86_64.rpm`.
+
+**macOS 13 or newer.** Get the disk image for your Mac (Apple menu > About This Mac says which processor it has):
+[Apple processor](https://github.com/Lean-Link/regatta/releases/download/v0.2.1/Regatta_0.2.1_aarch64.dmg), M1 and later (14 MB), or
+[Intel processor](https://github.com/Lean-Link/regatta/releases/download/v0.2.1/Regatta_0.2.1_x64.dmg) (15 MB). Open it and drag Regatta onto the Applications folder.
+Apple has not checked the app, so macOS refuses to open it the first time. Close that message, then choose
+**Open Anyway** under System Settings > Privacy & Security. This is needed once.
+
+Regatta is developed and used on Windows. The packages for Linux and macOS are new: scripts tried the installed program
+on Ubuntu 22.04 and on macOS 15, with both processors, and on Fedora its programs without the window. Nobody has worked
+with it there day to day yet, so [say what you see](https://github.com/Lean-Link/regatta/issues). A double-click on an
+`.mpp` file does not open Regatta there: use File > Open. On a Mac, shortcuts such as Ctrl+S and Ctrl+Z are
+Command+S and Command+Z.
+
+The release page gives the files' SHA-256 checksums, if you want to compare them first.
 
 ## Why another planner
 
@@ -99,14 +126,26 @@ warns that the publisher is unknown.
 `regatta-mcp` is an MCP server: an assistant such as Claude starts it, and can then open,
 read and change plan files (`.regatta`, Microsoft Project `.mpp` and XML) without the window being open.
 
-The setup file installs it beside the program. To tell Claude Code about it, in PowerShell:
+It is installed along with the program. To tell Claude Code about it, on Windows, in PowerShell:
 
 ```powershell
 claude mcp add --scope user regatta -- "$env:LOCALAPPDATA\Regatta\regatta-mcp.exe"
 ```
 
-For the Claude desktop app, add it to `claude_desktop_config.json` (Settings > Developer > Edit Config), with the
-path of your own user folder, and start the app again:
+On Linux:
+
+```sh
+claude mcp add --scope user regatta -- /usr/bin/regatta-mcp
+```
+
+On a Mac:
+
+```sh
+claude mcp add --scope user regatta -- /Applications/Regatta.app/Contents/MacOS/regatta-mcp
+```
+
+For the Claude desktop app, add it to `claude_desktop_config.json` (Settings > Developer > Edit Config) and start the
+app again. On Windows, with the path of your own user folder (elsewhere, the path above):
 
 ```json
 {
@@ -132,11 +171,13 @@ since a server that is running cannot be replaced.
 ## From the command line
 
 `regatta-cli` converts plan files and tells about them, without the window: for scripts, and for
-turning many plans into PDF or XML at once. The setup file installs it beside the program. In PowerShell:
+turning many plans into PDF or XML at once. It is installed along with the program. On Windows, in PowerShell:
 
 ```powershell
 & "$env:LOCALAPPDATA\Regatta\regatta-cli.exe" convert C:\Plans\move.mpp C:\Plans\move.pdf
 ```
+
+On Linux it is `regatta-cli`, on a Mac `/Applications/Regatta.app/Contents/MacOS/regatta-cli`.
 
 The ending of each name says its format. It reads `.mpp` (Project 2010 or newer), Microsoft Project XML, `.regatta`
 and JSON, and writes those and CSV, SVG and PDF (the Gantt chart; `--critical` and `--baseline` mark it).

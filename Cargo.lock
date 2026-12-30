@@ -49,7 +49,7 @@ checksum = "2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902"
 
 [[package]]
 name = "app-core"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "cfb 0.14.0",
  "chrono",
@@ -475,7 +475,7 @@ dependencies = [
 
 [[package]]
 name = "core-model"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "chrono",
  "proptest",
@@ -848,7 +848,7 @@ dependencies = [
 
 [[package]]
 name = "exchange"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "chrono",
  "core-model",
@@ -1889,7 +1889,7 @@ dependencies = [
 
 [[package]]
 name = "mpp"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "cfb 0.14.0",
  "chrono",
@@ -1919,7 +1919,7 @@ dependencies = [
 
 [[package]]
 name = "mspdi"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "chrono",
  "core-model",
@@ -2549,7 +2549,7 @@ dependencies = [
 
 [[package]]
 name = "regatta"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "app-core",
  "serde_json",
@@ -2560,7 +2560,7 @@ dependencies = [
 
 [[package]]
 name = "regatta-cli"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "app-core",
  "serde_json",
@@ -2569,7 +2569,7 @@ dependencies = [
 
 [[package]]
 name = "regatta-mcp"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "app-core",
  "chrono",
@@ -2755,7 +2755,7 @@ dependencies = [
 
 [[package]]
 name = "scheduler"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "chrono",
  "core-model",
@@ -3070,7 +3070,7 @@ checksum = "ff7589a1859b09232522bb9edf076ca7fcf14ded96685d3fa629db73023ffbb7"
 
 [[package]]
 name = "storage"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "core-model",
  "rusqlite",
