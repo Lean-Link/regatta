@@ -279,7 +279,10 @@ export function Grid(p: Props) {
                   e.preventDefault();
                   p.onHeadMenu!(c.id);
                 })}>
-                <span className={`grow ${c.oneLine ? "truncate" : "line-clamp-2"}`} style={{ textAlign: c.titleAlign ?? "left" }}>{c.title}</span>
+                <span className={`grow ${c.oneLine ? "truncate" : "line-clamp-2"}`} style={{ textAlign: c.titleAlign ?? "left" }}>
+                  {/* Drawn, since not every system has a font with this sign. */}
+                  {c.title === "ⓘ" ? <Icon name="info" size={14} /> : c.title}
+                </span>
                 {f && (
                   <button type="button" aria-label={`Filter ${c.title}`}
                     className={`rounded p-0.5 hover:bg-hover ${f.on ? "text-accent" : ""}`}

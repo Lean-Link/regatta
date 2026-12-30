@@ -26,6 +26,14 @@ out="$2"
 state=0
 fail() { echo "::error::$1"; state=1; }
 shot() { import -window root "$out/$1.png" 2>/dev/null || echo "no picture: $1"; }
+# A click somewhere in the sheet, then with the keys: the first cell, three rows down to "Permit review", and to its
+# duration, the fourth column.
+to_duration() {
+  xdotool mousemove --window "$win" 257 420 click 1
+  sleep 1
+  key ctrl+Home
+  key Down Down Down Right Right Right
+}
 key() { xdotool key --delay 150 "$@"; sleep 0.8; }
 mcp="$(command -v regatta-mcp)" cli="$(command -v regatta-cli)"
 . "$(dirname "$0")/smoke-plan.sh"
@@ -48,12 +56,7 @@ kill -0 "$pid" 2>/dev/null || fail "Regatta is not running any more"
 if [ "$state" = 0 ]; then
   xdotool windowactivate --sync "$win"
   xdotool getwindowgeometry "$win"
-  # A click somewhere in the sheet, then with the keys: the first cell, three rows down to "Permit review", and to its
-  # duration, the fourth column.
-  xdotool mousemove --window "$win" 257 420 click 1
-  sleep 1
-  key ctrl+Home
-  key Down Down Down Right Right Right
+  to_duration
   shot 2-duration-selected
   xdotool type --delay 100 "30d"
   sleep 0.5
@@ -64,6 +67,8 @@ if [ "$state" = 0 ]; then
   sleep 3
   shot 4-saved
   finish_is "$plan" 2027-08-12 "The longer task was not saved"
+  # The first time, a message says that the file as it was is kept beside it.
+  key Escape
   key ctrl+z
   key ctrl+s
   sleep 3
@@ -72,7 +77,20 @@ if [ "$state" = 0 ]; then
   key F1
   sleep 1
   shot 6-help
-  kill -0 "$pid" 2>/dev/null || fail "Regatta stopped while it was used"
+  key Escape
+  # Closing the window with a change that is not saved: it asks, and Enter saves.
+  to_duration
+  xdotool type --delay 100 "40d"
+  key Return
+  key alt+F4
+  sleep 2
+  shot 7-asks
+  kill -0 "$pid" 2>/dev/null || fail "Regatta closed without asking about the change"
+  key Return
+  sleep 4
+  shot 8-closed
+  finish_is "$plan" 2027-08-26 "The change was not saved on closing"
+  kill -0 "$pid" 2>/dev/null && fail "Regatta still runs after its window was closed"
 fi
 ls -la "$HOME"
 kill "$pid" 2>/dev/null

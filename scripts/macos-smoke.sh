@@ -23,6 +23,13 @@ click() {
       \$.CGEventPost(\$.kCGHIDEventTap, \$.CGEventCreateMouseEvent(\$(), kind, at, \$.kCGMouseButtonLeft)); delay(0.2); }" || fail "Could not click"
   sleep 1
 }
+# A click somewhere in the sheet, below the title bar of 28 points, then with the keys: the first cell, three rows down to
+# "Permit review", and to its duration, the fourth column.
+to_duration() {
+  click "$((${at%%,*} + 257))" "$((${at##*, } + 28 + 420))"
+  press "key code 115 using {command down}"
+  for code in 125 125 125 124 124 124; do press "key code $code"; done
+}
 mcp="$bin/regatta-mcp" cli="$bin/regatta-cli"
 . "$(dirname "$0")/smoke-plan.sh"
 
@@ -46,11 +53,7 @@ shot 1-opened
 if [ "$state" = 0 ]; then
   at="$(events "get position of window 1 of $me")"
   echo "window at $at, size $(events "get size of window 1 of $me")"
-  # A click somewhere in the sheet, then with the keys: the first cell, three rows down to "Permit review", and to its
-  # duration, the fourth column.
-  click "$((${at%%,*} + 257))" "$((${at##*, } + 28 + 420))"
-  press "key code 115 using {command down}"
-  for code in 125 125 125 124 124 124; do press "key code $code"; done
+  to_duration
   shot 2-duration-selected
   press 'keystroke "30d"'
   press "key code 36"
@@ -59,6 +62,8 @@ if [ "$state" = 0 ]; then
   sleep 2
   shot 4-saved
   finish_is "$plan" 2027-08-12 "The longer task was not saved"
+  # The first time, a message says that the file as it was is kept beside it.
+  press "key code 53"
   # Command+Z is also in the menu bar, which must not keep it from the plan.
   press 'keystroke "z" using {command down}'
   press 'keystroke "s" using {command down}'
@@ -67,7 +72,20 @@ if [ "$state" = 0 ]; then
   finish_is "$plan" 2027-07-29 "The undone change was not saved"
   press "key code 122"
   shot 6-help
-  kill -0 "$pid" 2>/dev/null || fail "Regatta stopped while it was used"
+  press "key code 53"
+  # Quitting with a change that is not saved: it asks, and Enter saves.
+  to_duration
+  press 'keystroke "40d"'
+  press "key code 36"
+  press 'keystroke "q" using {command down}'
+  sleep 2
+  shot 7-asks
+  kill -0 "$pid" 2>/dev/null || fail "Regatta quit without asking about the change"
+  press "key code 36"
+  sleep 4
+  shot 8-closed
+  finish_is "$plan" 2027-08-26 "The change was not saved on quitting"
+  kill -0 "$pid" 2>/dev/null && fail "Regatta still runs after it was quit"
 fi
 ls -la "$work/home"
 kill "$pid" 2>/dev/null
